@@ -1,0 +1,20 @@
+#program for Demosntrating the Functionality of Arithmetic Operatyors
+a=float(input("ENTER FIRST NUMBER:"))
+b=float(input("ENTER SECOND NUMBER:"))
+print("="*50)
+print("\t\tsum {},{}={}".format(a,b,a+b))
+print("="*50)
+print("\t\tsub {},{}={}".format(a,b,a-b))
+print("="*50)
+print("\t\tmul {},{}={}".format(a,b,a*b))
+print("="*50)
+print("\t\tdiv {},{}={}".format(a,b,a/b))
+print("="*50)
+print("\t\tfloordiv {},{}={}".format(a,b,a//b))
+print("="*50)
+print("\t\tmod {},{}={}".format(a,b,a%b))
+print("="*50)
+print("\t\texp {},{}={}".format(a,b,a**b))
+print("="*50)
+
+
